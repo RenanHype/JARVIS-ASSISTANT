@@ -1,0 +1,21 @@
+{
+  "name": "jarvis-assistant",
+  "version": "1.0.0",
+  "description": "Assistente virtual Jarvis em Node.js com reconhecimento de voz offline",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "fs-extra": "^11.2.0",
+    "node-record-lpcm16": "^1.0.0",
+    "open": "^10.1.0",
+    "vosk": "^0.3.32"
+  },
+  "author": "BLACKBOXAI",
+  "license": "MIT"
+}
